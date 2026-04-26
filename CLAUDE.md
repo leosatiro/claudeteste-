@@ -37,7 +37,7 @@ Single-file Streamlit app (`app.py`) that fetches Brazilian stock data via `yfin
 
 ## GitHub Auto-Sync
 
-Repository: `https://github.com/leosatiro/Meu-Projeto`
+Repository: `https://github.com/leosatiro/claudeteste-`
 
 A Stop hook in `.claude/settings.json` automatically commits and pushes all changes to GitHub at the end of every Claude Code response. No manual `git push` is needed.
 
