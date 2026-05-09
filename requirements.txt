@@ -2,3 +2,5 @@ streamlit
 yfinance
 plotly
 pandas
+python-telegram-bot==21.*
+python-dotenv
